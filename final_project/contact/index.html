@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!--
+	Author: Miguel Torres
+	Date: December 06, 2026
+	This is the final Project Contact Page for COP 3835
+	-->
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/menu.css">
+    <link rel="stylesheet" href="../styles/pages.css">
+    </head>
+    <body>
+        <header>
+        <h1>Web Design in Information Technology</h1>
+        <p>
+            Understanding the importance of web design
+        </p>
+    </header>
+
+    <nav id="nav_menu" aria-label="Main navigation">
+            <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../importance/index.html">Importance</a></li>
+            <li><a href="../principles/index.html">Principles</a></li>
+            <li><a href="../responsive/index.html">Responsive</a></li>
+            <li><a href="../security/index.html">Security</a></li>
+            <li><a href="index.html" class="current" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+
+        <div class="contact_layout">
+            <section class="contact_form">
+                <h2>Contact Form</h2>
+                <form action="mailto:mtorr303@fiu.edu" method="post" enctype="text/plain">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="topic">Topic:</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">Select a topic</option>
+                        <option value="Importance">Importance of Web Design</option>
+                        <option value="Principles">Web Design Principles</option>
+                        <option value="Responsive">Responsive Design</option>
+                        <option value="Security">Website Security</option>
+                        <option value="General">General Information</option>
+                    </select>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <input type="submit" value="Submit">
+                </form>
+            </section>
+
+            <section class="contact_information">
+                <h2>Contact Information</h2>
+                <img src="../images/ContactIconImage.jpg" alt="Contact Icon">
+                <p>
+                    Email: <a href="mailto:mtorr303@fiu.edu"></a>
+                </p>
+            </section>
+        </div>
+        </main>
+        <footer>
+            <p>
+            <a href="index.html">Home</a> | <a href="mailto:mtorr303@fiu.edu">Email</a>
+        </p>
+        <p>
+            &copy; 2026 Web Design in IT
+        </p>
+        </footer>
+    </body>
+</html>

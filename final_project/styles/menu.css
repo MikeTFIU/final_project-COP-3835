@@ -1,0 +1,53 @@
+/*
+    Author: Miguel Torres
+    Date: December 06, 2026
+    Description: This is the final project CSS menu file for COP 3835
+*/
+
+#nav_menu {
+    background-color: white;
+    border: 1px solid #527da0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px #b0b0b0;
+}
+
+#nav_menu li {
+    border-right: 1px solid #162f46;
+}
+
+#nav_menu a {
+    display: block;
+    padding: 5px 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #162d46;
+}
+
+#nav_menu a.current {
+    background-color: #162f46;
+    color: white;
+    border-radius: 5px;
+}
+
+#nav_menu a:hover, #nav_menu a:focus {
+    background-color: #245b89;
+    color: white;
+    border-radius: 5px;
+}
+
+@media only screen and (max-width: 767px) {
+    #nav_menu ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #nav_menu li {
+        border-right: none;
+        border-bottom: 1px solid #527da0;
+    }
+
+    #nav_menu a {
+        padding: 10px;
+    }
+}
